@@ -1,0 +1,25 @@
+.left-section{
+    display: flex;
+    width: 15%;
+   justify-content: space-between;
+   align-items: center;
+}
+.subnav{
+    width: 90%;
+    margin:auto;
+    display: flex;
+    justify-content: space-between;
+}
+.right-section{
+    width: 60%;
+    display: flex;
+    align-items: center;
+}
+.d{
+    width: 20%;
+
+}
+nav{
+    width: 100%;
+    background-color: antiquewhite;
+}
